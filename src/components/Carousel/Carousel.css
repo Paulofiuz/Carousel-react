@@ -1,0 +1,51 @@
+.carousel-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.carousel {
+  width: 80%;
+  overflow: hidden;
+  cursor: grab;
+}
+
+.inner {
+  display: flex;
+}
+
+.item {
+  min-width: 320px;
+  padding: 12px;
+}
+
+.item img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.nav-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: #111;
+  color: #fff;
+  border-radius: 50%;
+  opacity: 0.85;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.nav-button:hover:not(:disabled) {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.nav-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
